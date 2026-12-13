@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "رفيق الإنجليزي",
+  "short_name": "رفيق الإنجليزي",
+  "description": "مكالمة إنجليزي بالصوت، عشر دقايق، مع تصحيح النطق والقواعد وملخص في الآخر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#F7F7FA",
+  "theme_color": "#F7F7FA",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
